@@ -1,0 +1,602 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Virda Porto's</title>
+    <link rel="icon" type="image/png" href="profile.JPG" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <div class="background-animation"></div>
+    <div class="floating-elements" id="floatingElements"></div>
+    <nav id="mainNav">
+      <div class="container nav-container">
+        <a href="#" class="logo">Virda🐾 </a>
+        <div class="nav-links">
+          <a href="#home">Home</a>
+          <a href="#education">Education</a>
+          <a href="#journey">Journey</a>
+          <a href="#skills">Skills</a>
+          <a href="#project">Project</a>
+        </div>
+        <button
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Toggle mobile menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <div class="mobile-nav" id="mobileNav">
+        <a href="#home" onclick="closeMobileMenu()">
+          <i class="fas fa-home"></i> Home
+        </a>
+        <a href="#education" onclick="closeMobileMenu()">
+          <i class="fas fa-graduation-cap"></i> Education
+        </a>
+        <a href="#journey" onclick="closeMobileMenu()">
+          <i class="fas fa-road"></i> Journey
+        </a>
+        <a href="#skills" onclick="closeMobileMenu()">
+          <i class="fas fa-code"></i> Skills
+        </a>
+        <a href="#project" onclick="closeMobileMenu()">
+          <i class="fas fa-briefcase"></i> Project <!-- buat ganti icon -->
+        </a>
+      </div>
+
+      <div
+        class="mobile-overlay"
+        id="mobileOverlay"
+        onclick="closeMobileMenu()"
+      ></div>
+    </nav>
+
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-text fade-in">
+            <h1>Hello! This is <span>Virda</span> Page!</h1>
+            <p>
+              An Informatics student who enjoys designing thoughtful interfaces
+              and building interactive front-end experiences. Currently learning
+              how to create simple, intuitive, and visually pleasing web
+              experiences
+            </p>
+            <a href="#journey" class="cta-button">Explore My Journey</a>
+            <a href="#project" class="cta-button">Project Showcase </a>
+          </div>
+          <div class="hero-visual fade-in">
+            <div class="floating-card">
+              <div class="card-content">
+                <div class="profile-avatar">
+                  <img src="profile.JPG" alt="Profile Image" />
+                </div>
+                <h3>" Virda🌸"</h3>
+                <p>Web Developt & Front-end Developt</p>
+                <div class="location-chip">
+                  <i class="fas fa-map-marker-alt"></i>
+                  <span>Indonesia, Sleman Regency</span>
+                </div>
+                <div
+                  style="
+                    margin-top: 20px;
+                    padding: 15px;
+                    background: rgba(190, 132, 185, 0.1);
+                    border-radius: 10px;
+                    width: 100%;
+                  "
+                >
+                  <p style="font-size: 0.9rem; margin-bottom: 5px">
+                    <strong>Coding Start:</strong>
+                  </p>
+                  <p
+                    style="
+                      font-size: 1.2rem;
+                      font-weight: 600;
+                      color: var(--accent);
+                    "
+                  >
+                    2023
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-down">
+        <a href="#education">
+          <i class="fas fa-chevron-down"></i>
+          <span>Scroll Down</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="education" class="education">
+      <div class="container">
+        <div class="section-title fade-in">
+          <h2>Education Status</h2>
+          <p>You can read this to know more about me.</p>
+        </div>
+        <div class="cards-grid">
+          <div class="glass-card pop-in">
+            <div class="card-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <h3 class="card-title">
+              Informatics Technology
+              <div class="subtitle">Undergraduate</div>
+            </h3>
+            <!-- <h3 class="card-title"> Informatics Technology </h3> -->
+            <p>
+              Currently pursuing a Bachelor’s degree in Informatics at
+              Universitas Pembangunan Nasional “Veteran” Yogyakarta. I am in my
+              sixth semester with a GPA of 3.5/4.0 and have a strong foundation
+              in information technology and programming. I have a strong
+              interest in software development and continuously improve my
+              technical skills and problem-solving abilities.
+            </p>
+            <div
+              style="
+                margin-top: 20px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+              "
+            >
+              <div
+                style="
+                  width: 10px;
+                  height: 10px;
+                  background: var(--accent);
+                  border-radius: 50%;
+                "
+              ></div>
+              <span>Status: <strong>Informatics Student </strong></span>
+            </div>
+          </div>
+
+          <div class="glass-card pop-in">
+            <div class="card-icon">
+              <i class="fas fa-laptop-code"></i>
+            </div>
+            <h3 class="card-title">Self-Taught Developer</h3>
+            <p>
+              Exploring programming on my own through online courses, bootcamps,
+              and hands-on projects, while keeping up with my university
+              studies.
+            </p>
+            <div
+              style="
+                margin-top: 20px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+              "
+            >
+              <div
+                style="
+                  width: 10px;
+                  height: 10px;
+                  background: var(--primary);
+                  border-radius: 50%;
+                "
+              ></div>
+              <span>Learning Method: <strong>Online & Self-Study</strong></span>
+            </div>
+          </div>
+
+          <div class="glass-card pop-in">
+            <div class="card-icon">
+              <i class="fas fa-rocket"></i>
+            </div>
+            <h3 class="card-title">Aspirations</h3>
+            <p>
+              To contribute to impactful software projects that solve real-world
+              problems, while continuously enhancing my expertise in
+              programming, problem-solving, and innovative technology. I aim to
+              combine my academic knowledge with self-taught skills to create
+              meaningful solutions and grow as a professional developer
+            </p>
+            <div
+              style="
+                margin-top: 20px;
+                display: flex;
+                align-items: center;
+                gap: 10px;
+              "
+            >
+              <div
+                style="
+                  width: 10px;
+                  height: 10px;
+                  background: var(--secondary);
+                  border-radius: 50%;
+                "
+              ></div>
+              <span>Status: <strong>In Progress</strong></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="journey" class="journey">
+      <div class="container">
+        <div class="section-title fade-in">
+          <h2>My Coding Journey</h2>
+          <p>
+            My development journey started in 2023 and is still going strong.<br />
+            Here’s how I’ve grown and learned along the way.
+          </p>
+        </div>
+
+        <div class="journey-timeline">
+          <div class="timeline-item fade-in">
+            <div class="timeline-year">2023</div>
+            <div class="timeline-content">
+              <h3 style="margin-bottom: 10px; color: white">The Beginning</h3>
+              <p>
+                After graduating from high school, I continued my studies at UPN
+                “Veteran” Yogyakarta, majoring in Informatics. At the beginning
+                of my studies, I learned C++ and SQL programming, as well as
+                database concepts. This initial challenge helped me develop
+                logical thinking and coding skills. By the second semester, I
+                expanded my knowledge to computer networking, from Wi-Fi
+                connections to inter-computer networks. Each challenge
+                strengthened my technical abilities and taught me perseverance
+                and problem-solving, forming a solid foundation for my journey
+                in technology.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item fade-in">
+            <div class="timeline-year">2024</div>
+            <div class="timeline-content">
+              <h3 style="margin-bottom: 10px; color: white">
+                Exploring Languages
+              </h3>
+              <p>
+                After completing semesters 1 and 2, I continued to expand my
+                skills from semester 3 to 5 by exploring various programming
+                languages and web technologies. I learned using front-end
+                technologies such as HTML and CSS for structure and styling,and
+                JavaScript to build interactive websites, and also delved into
+                Java, Python, and PHP to broaden my understanding of programming
+                and application development. During this period, I worked on
+                small projects that combined logic and creativity, helping me
+                strengthen my technical skills and prepare for more advanced
+                challenges in the field of technology.
+              </p>
+            </div>
+          </div>
+          <div class="timeline-item fade-in">
+            <div class="timeline-year">2025</div>
+            <div class="timeline-content">
+              <h3 style="margin-bottom: 10px; color: white">Current Focus</h3>
+              <p>
+                From 2025 until now, I have focused on developing my front-end
+                skills, building interactive and user-friendly websites Using
+                front-end technologies such as HTML and CSS for structure and
+                styling, along with JavaScript for interactivity.” I have
+                explored modern design practices, responsive layouts, and
+                dynamic UI elements to enhance the user experience. During this
+                time, I worked on several projects that allowed me to implement
+                animations, interactive components, and web accessibility best
+                practices. This journey has strengthened my front-end
+                development expertise and prepared me to create engaging and
+                efficient web interfaces for real-world applications.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="skills">
+      <div class="container">
+        <div class="section-title fade-in">
+          <h2>Programming Skills</h2>
+          <p>
+            Languages and technologies I've learned since starting my journey in
+            2023
+          </p>
+        </div>
+
+        <div class="skills-container">
+          <div class="skill-category pop-in">
+            <div class="skill-header">
+              <div class="skill-icon">
+                <i class="fas fa-code"></i>
+              </div>
+              <div>
+                <h3 style="color: white; margin-bottom: 5px">
+                  Language Skill
+                </h3>
+                <p style="color: var(--gray); font-size: 0.9rem">
+                  Broadening my skillset
+                </p>
+              </div>
+            </div>
+            <div class="skill-items">
+              <div class="skill-item">PHP</div>
+              <div class="skill-item">C++</div>
+              <div class="skill-item">JavaScript</div>
+              <div class="skill-item">Java</div>
+              <div class="skill-item">HTML</div>
+              <div class="skill-item">CSS</div>
+              <div class="skill-item">Phyton</div>
+            </div>
+            <p style="margin-top: 20px">
+              I have learned and continue to explore programming languages such
+              as HTML, CSS, JavaScript, Java, Python, and PHP. By constantly
+              expanding my skills, I am able to build interactive, efficient,
+              and user-friendly web applications. This ongoing learning journey
+              also helps me stay updated with new technologies and improve my
+              problem-solving abilities in front-end development.
+            </p>
+          </div>
+
+          <div class="skill-category pop-in">
+            <div class="skill-header">
+              <div class="skill-icon">
+                <i class="fas fa-tools"></i>
+              </div>
+              <div>
+                <h3 style="color: white; margin-bottom: 5px">Commondly Used</h3>
+                <p style="color: var(--gray); font-size: 0.9rem">
+                  Broadening my skillset
+                </p>
+              </div>
+            </div>
+            <div class="skill-items ">
+              <div class="skill-item">JavaScript</div>
+              <div class="skill-item">HTML</div>
+              <div class="skill-item">CSS</div>
+            </div>
+            <p>
+              My journey has been focused on practical As a front-end developer,
+              I continuously develop my skills in front-end technologies. In
+              addition, I am proficient in using design tools such as Figma and
+              Canva. These skills are essential for a front-end developer, as
+              they help create attractive and functional user interfaces.
+            </p>
+          </div>
+          <div class="skill-category pop-in">
+            <div class="skill-header">
+              <div class="skill-icon">
+                <i class="fas fa-tools"></i>
+              </div>
+              <div>
+                <h3 style="color: white; margin-bottom: 5px">Design App</h3>
+                <p style="color: var(--gray); font-size: 0.9rem">
+                  Tools For Front-End Developer
+                </p>
+              </div>
+            </div>
+            
+            
+            <div  
+              style="
+                margin-top: 20px;
+                padding: 15px;
+                background: rgba(48, 105, 152, 0.1);
+                border-radius: 10px;
+                border-left: 4px solid var(--python-pink);
+              "
+            
+              <div  class="design-tools">
+                <img src="figma.png" alt="Figma">
+                <!-- <img src="canva.jpg" alt="Canva">
+                <img src="bootstrap.jpg" alt="Bootstrap"> -->
+                <p>
+                  <b> Figma </b> to help create designs and things that support my designs
+                                 attractive design  
+                </p>
+                </div>
+                
+            <div
+              style="
+                margin-top: 20px;
+                padding: 15px;
+                background: rgba(48, 105, 152, 0.1);
+                border-radius: 10px;
+                border-left: 4px solid var(--python-pink);
+              "
+            
+              <div class="design-tools">
+                <!-- <img src="figma.png" alt="Figma"> -->
+                <img src="canva.jpg" alt="Canva">
+                <!-- <img src="bootstrap.jpg" alt="Bootstrap"> -->
+                 <p>
+                    <b>Canva</b> to create the icon, and properti and things that support my designs
+                 </p>
+                </div>
+
+            <div 
+              style="
+                margin-top: 20px;
+                padding: 15px;
+                background: rgba(48, 105, 152, 0.1);
+                border-radius: 10px;
+                border-left: 4px solid var(--python-pink);
+              "
+            
+              <div class="design-tools">
+                <!-- <img src="figma.png" alt="Figma"> -->
+                <!-- <img src="canva.jpg" alt="Canva"> -->
+                <img src="bootstrap.jpg" alt="Bootstrap">
+                <p> 
+                    <b>Bootsrap</b> to help me find some more varied interface designs for my web design
+                </p>
+                </div> 
+          </div>
+        </div>
+      </div>
+      
+    </section>
+
+    <section id="project" class="project">
+  <div class="container">
+    <div class="section-title fade-in">
+      <h2>Selected Projects</h2>
+      <p>Let’s take a look at some of the projects I’ve worked on.</p>
+    </div>
+
+    <div class="skills-container">
+
+      <!-- PROJECT 1 -->
+      <div class="skill-category pop-in">
+        <div class="skill-header">
+          <div class="skill-icon">
+            <i class="fas fa-1"></i>
+          </div>
+          <div>
+            <h3 style=" margin-bottom: 0px; margin-top: 0%">Bloomify 🌸</h3>
+            <p class = "project-ket">UI/UX Website</p>
+            
+            <p style="color: var(--gray); font-size: 0.9rem">
+              link to access
+              <a
+                href="https://www.figma.com/design/m9sRgRLlZuCrJ1IX6gOy2V/BLOOMIFY-%F0%9F%8C%B8?node-id=0-1&t=OijiIP12JkWyJyiu-1"
+                target="_blank"
+              >
+                click here!
+              </a>
+            </p>
+          </div>
+        </div>
+
+        <p>
+          Bloomify is developed as an e-commerce platform aimed at helping local
+          florists from various regions promote and sell their flower products
+          online. Through this website, florists can reach a wider market, while
+          customers can easily discover and order flowers from multiple shops
+          within a single, centralized platform.
+        </p>
+      </div>
+
+      <!-- PROJECT 2 (NANTI KE BAWAH) -->
+      <div class="skill-category pop-in">
+        <div class="skill-header">
+          <div class="skill-icon">
+            <i class="fas fa-2"></i>
+          </div>
+          <div>
+            <h3 style="color: white; margin-bottom: 0px; margin-top: 0%;">
+              Edu Play Kids 🎓
+            </h3>
+            <p class = "project-ket">UI/UX Mobile App</p>
+            <p style="color: var(--gray); font-size: 0.9rem">
+              link to access
+              <a href="https://www.figma.com/design/nHR5zD4cIErcj48So52kfh/EduPlayKids?node-id=0-1&t=IhUtbSkodcet6DhO-1" target="_blank">click here!</a>
+            </p>
+          </div>
+        </div>
+
+        <p>
+          EduPlay Kids is an interactive educational application designed for children aged 0–1 years. 
+          The app supports early childhood learning through simple games, playful activities, 
+          and child-friendly visuals that encourage cognitive and motor skill development.
+        </p>
+      </div>
+
+        
+      <!-- PROJECT 3 (NANTI KE BAWAH) -->
+      <div class="skill-category pop-in">
+        <div class="skill-header">
+          <div class="skill-icon">
+            <i class="fas fa-3 "></i>
+          </div>
+          <div>
+            <h3 style="color: white; margin-bottom: 0px; margin-top: 0%;">
+              Nusantara Batik 🛍️
+            </h3>
+            <p class = "project-ket">UI/UX Mobile App</p>
+            <p style="color: var(--gray); font-size: 0.9rem">
+              link to access
+              <a href="https://www.figma.com/design/wLuLfbKliDXb3udv3u0XRp/Nusantara-Batik?node-id=0-1&t=ZiNsHPBhsCRCOYen-1" target="_blank">click here!</a>
+            </p>
+          </div>
+        </div>
+
+        <p>
+        Mobile app design for a batik store that showcases Indonesia’s cultural heritage through a modern and elegant interface.
+        The design focuses on product exploration, intuitive navigation, and a seamless shopping experience while highlighting batik patterns, colors, and local identity.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+    
+    <footer>
+      <div class="container">
+        <div class="footer-content">
+          <div>
+            <h2
+              style="
+                font-size: 1.8rem;
+                margin-bottom: 10px;
+                background: var(--gradient-1);
+                -webkit-background-clip: text;
+                background-clip: text;
+                color: transparent;
+              "
+            >
+              <a
+                href="www.linkedin.com/in/firda-zara-8b8b753a9"
+                style="text-decoration: none; color: inherit"
+                >Virda🐾</a
+              >
+            </h2>
+            <p style="color: var(--gray)">
+              A Front-end Developer from Sleman Regency
+            </p>
+            <p style = " font-size: 10px; color: rgb(250, 154, 170)"> Contact me if you need collaboration, project inquiries, or design support.  </p>
+          </div>
+          
+          <div class="social-links">
+            <a href="https://github.com/Virdaaaa" class="social-link"><i class="fab fa-github"></i></a>
+            <a href="https://www.instagram.com/veachy_?igsh=MTEyNW9raG52azVndQ==" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="mailto:virdazaraa@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
+            <a href="www.linkedin.com/in/firda-zara-8b8b753a9" class="social-link"
+              ><i class="fab fa-linkedin"></i
+            ></a>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>
+            &copy;
+            <script>
+              document.write(new Date().getFullYear());
+            </script>
+            <b>Virda🐾</b>, All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <button class="scroll-to-top" id="scrollToTop" aria-label="Scroll to top">
+      <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
